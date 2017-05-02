@@ -1,13 +1,13 @@
-Quacker is a monitoring tool that watches systems, notifies (quacks) when conditions are met, and logs the results.
+Quacker is a monitoring tool that watches systems, quacks (notifies) when conditions are met, and logs the results.
 
-Quacker speaks:
+Quacker knows:
 - HTTP
 - XMPP
 
-Quacker notifies via:
+Quacker quacks:
 - email
 
-Quacker logs into:
+Quacker logs:
 - MongoDB
 
 Quacker is configured with XML.
