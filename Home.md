@@ -1,4 +1,4 @@
-Quacker is a monitoring tool that watches systems, quacks (notifies) when conditions are met, and logs the results.
+Quacker is a monitoring tool that watches systems and quacks (notifies) when conditions are met.
 
 Quacker knows:
 - HTTP
