@@ -15,7 +15,7 @@ Quacker knows how to watch:
   - MySQL
   - Mongo
 - Caches:
-  - MemCached (https://memcached.org/)
+  - [MemCached](https://memcached.org/)
 
 Quacker quacks via:
 - email
