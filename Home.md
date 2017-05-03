@@ -1,17 +1,37 @@
-Quacker is a monitoring tool that watches systems and quacks (notifies) when conditions are met.
+Quacker is a monitoring tool that watches systems and quacks (notifies) when conditions are met.  It is configured using XML, which may be specified in many files to encapsulate different logical groups of servers.
+   
+    <configuration>
+      <servers>
+        <services>
+          <serviceChecks>
+            <!-- Service checks go here -->
+          </serviceChecks>
+        </services>
+      </servers>
+      <notifiers>
+        <!-- Notifiers go here -->
+      </notifiers>
+    </configuration>
 
 # Service Checks
 
+Quacker is fluent in a wide variety of protocols, and may be easily extended to add new protocols.  The protocol of a `serviceCheck` is specified by the `type` element.
+
 ## [ICMP Ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) 
-asks a server to (currently IPV4, not IPV6) 
+Quacker can ping a server to measure latency (currently over IPV4, not IPV6). 
 
 ## [Munin](http://munin-monitoring.org/)
-Quacker can interrogate a server running munin-node for details about .
+Quacker can interrogate a server running `munin-node` for any metric made available by a munin plugin (eg CPU, memory, network usage etc).
 
-- Protocols:
-  - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) (unsecured / with credentials)
-  - [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol)
-  - [XMPP](https://en.wikipedia.org/wiki/XMPP) ([Jabber](https://www.jabber.org/))
+## [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) 
+Quacker can make HTTP connections, either unsecured or using credentials, to any open port on a server.
+
+## [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol)
+Quacker can connect to a directory server.
+
+## [XMPP](https://en.wikipedia.org/wiki/XMPP) ([Jabber](https://www.jabber.org/))
+Quacker can 
+
   - [SVN](https://subversion.apache.org/)
   - [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) / [Samba](https://www.samba.org/samba/)
 - Databases:
@@ -23,8 +43,6 @@ Quacker can interrogate a server running munin-node for details about .
 
 Quacker quacks via:
 - email
-
-Quacker logs into:
-- MongoDB
+- log file
 
 Quacker is configured with XML.
