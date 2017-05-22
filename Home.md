@@ -13,9 +13,7 @@ Quacker is a monitoring tool that watches systems and quacks (notifies) when con
       </notifiers>
     </configuration>
 
-# Service Checks
-
-Quacker is fluent in a wide variety of protocols, and may be easily extended to add new protocols.  The protocol of a `serviceCheck` is specified by the `type` element.
+[[Service Checks]] watch systems, and [[Notifiers]] communicate the results.
 
 ## [ICMP Ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) 
 Quacker can ping a server to measure latency (currently over IPV4, not IPV6). 
