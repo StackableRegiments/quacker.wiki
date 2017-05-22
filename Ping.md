@@ -1,0 +1,1 @@
+[ICMP Ping](https://en.wikipedia.org/wiki/Ping_(networking_utility))
