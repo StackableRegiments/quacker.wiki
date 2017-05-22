@@ -1,4 +1,5 @@
 [[Home]]
+
 [[Service Checks]]
 - [[Ping]]
 - [[Munin]]
@@ -9,6 +10,7 @@
 - [[SMB]]
 - [[Database]]
 - [[Cache]]
+
 [[Notifiers]]
 - [[Email]]
 - [[Log file]]
