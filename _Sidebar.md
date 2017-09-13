@@ -20,3 +20,7 @@ Special:
 [[Notifiers]]
 - [[Email]]
 - [[Log file]]
+
+[[History]]
+- [[InMemory]]
+- [[MongoDB]]
