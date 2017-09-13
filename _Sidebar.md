@@ -2,7 +2,6 @@
 
 [[Service Checks]]
 
-Basic:
 - [[Ping]]
 - [[Munin]]
 - [[HTTP]]
@@ -12,10 +11,8 @@ Basic:
 - [[SMB]]
 - [[Database]]
 - [[Cache]]
-
-Special:
-- [[Dependency]]
-- [[Script]]
+- *[[Dependency]]*
+- *[[Script]]*
 
 [[Notifiers]]
 - [[Email]]
