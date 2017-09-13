@@ -1,3 +1,1 @@
-## Caches
-
-### [MemCached](https://memcached.org/)
+## [MemCached](https://memcached.org/)
