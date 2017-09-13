@@ -14,7 +14,7 @@ In Quacker configuration, `servers` are groups of `services`.  Each `serviceChec
 
 The protocol of a `serviceCheck` is specified by the `type` element.
 
-Types include:
+Basic types include:
 - [[Ping]]
 - [[Munin]]
 - [[HTTP]]
@@ -24,3 +24,7 @@ Types include:
 - [[SMB]]
 - [[Database]]
 - [[Cache]]
+
+Special types include:
+- [[Dependency]]
+- [[Script]]
