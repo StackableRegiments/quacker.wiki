@@ -2,20 +2,20 @@
 
 [[Service Checks]]
 
-Basic:
-- [[Ping]]
-- [[Munin]]
-- [[HTTP]]
-- [[LDAP]]
-- [[XMPP]]
-- [[SVN]]
-- [[SMB]]
-- [[Database]]
-- [[Cache]]
+  Basic:
+  - [[Ping]]
+  - [[Munin]]
+  - [[HTTP]]
+  - [[LDAP]]
+  - [[XMPP]]
+  - [[SVN]]
+  - [[SMB]]
+  - [[Database]]
+  - [[Cache]]
 
-Special:
-- [[Dependency]]
-- [[Script]]
+  Special:
+  - [[Dependency]]
+  - [[Script]]
 
 [[Notifiers]]
 - [[Email]]
