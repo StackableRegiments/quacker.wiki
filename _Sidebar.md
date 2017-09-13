@@ -1,6 +1,7 @@
 [[Home]]
 
 [[Service Checks]]
+
 Basic:
 - [[Ping]]
 - [[Munin]]
@@ -11,6 +12,7 @@ Basic:
 - [[SMB]]
 - [[Database]]
 - [[Cache]]
+
 Special:
 - [[Dependency]]
 - [[Script]]
